@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Goals | Student Academic Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+  <img class="avatar" src="profile.png" alt="Student profile">
+  <p class="side-label">STUDENT WORKSPACE</p>
+  <nav>
+    <a href="dashboard.html">Home</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="subjects.html">Subjects</a>
+    <a class="active" href="goals.html">Academic Goals</a>
+    <a href="profile.html">Profile</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+</aside>
+  <main class="main">
+    <header class="topbar"><h1>Student Academic Dashboard</h1><span>Academic Workspace</span></header>
+    <section class="page">
+      
+<div class="panel">
+  <h2>Academic Goals</h2>
+  <p>Add goals and tick them off as you complete them.</p>
+  <form id="goalForm" class="inline-form">
+    <input id="goalInput" type="text" placeholder="Enter a new academic goal" required>
+    <button type="submit">Add Goal</button>
+  </form>
+  <ul id="goalList">
+    <li><label><input type="checkbox" class="goal-check"> Complete pending assignments</label> <button class="delete" type="button">×</button></li>
+    <li><label><input type="checkbox" class="goal-check"> Revise class notes</label> <button class="delete" type="button">×</button></li>
+    <li><label><input type="checkbox" class="goal-check"> Practise weekly questions</label> <button class="delete" type="button">×</button></li>
+  </ul>
+  <p><strong>Completed: <span id="goalProgressText">0%</span></strong></p>
+</div>
+
+    </section>
+    <footer>Student Academic Dashboard</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | Student Academic Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+  <img class="avatar" src="profile.png" alt="Student profile">
+  <p class="side-label">STUDENT WORKSPACE</p>
+  <nav>
+    <a href="dashboard.html">Home</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="goals.html">Academic Goals</a>
+    <a class="active" href="profile.html">Profile</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+</aside>
+  <main class="main">
+    <header class="topbar"><h1>Student Academic Dashboard</h1><span>Academic Workspace</span></header>
+    <section class="page">
+      
+<div class="panel">
+  <h2>Student Profile</h2>
+  <img class="profile-large" src="profile.png" alt="Student profile placeholder">
+  <form id="profileForm">
+    <p><label>Name: <input type="text" placeholder="Enter your name"></label></p>
+    <p><label>Course: <input type="text" placeholder="Enter your course"></label></p>
+    <p><label>Semester: <input type="text" placeholder="Enter your semester"></label></p>
+    <p><label>Roll number: <input type="text" placeholder="Enter your roll number"></label></p>
+    <p><label>Email: <input type="email" id="profileEmail" readonly></label></p>
+  </form>
+</div>
+
+    </section>
+    <footer>Student Academic Dashboard</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

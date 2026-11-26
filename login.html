@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+  <main class="login-box">
+    <img class="login-avatar" src="profile.png" alt="Student profile placeholder">
+    <h1>Welcome, Student!</h1>
+    <h2>Student Academic Dashboard</h2>
+    <p>Please log in to continue your academic journey.</p>
+    <form id="loginForm">
+      <label for="email">Email Address</label>
+      <input id="email" type="email" placeholder="Enter your email" required>
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Enter password (minimum 6 characters)" minlength="6" required>
+      <button type="submit">Login</button>
+      <p id="loginMessage" class="message"></p>
+    </form>
+    <p class="muted">Demo login only. This checks input format and does not provide secure authentication.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

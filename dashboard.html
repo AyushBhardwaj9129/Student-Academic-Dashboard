@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Student Academic Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+  <img class="avatar" src="profile.png" alt="Student profile">
+  <p class="side-label">STUDENT WORKSPACE</p>
+  <nav>
+    <a class="active" href="dashboard.html">Home</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="subjects.html">Subjects</a>
+    <a href="goals.html">Academic Goals</a>
+    <a href="profile.html">Profile</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+</aside>
+  <main class="main">
+    <header class="topbar"><h1>Student Academic Dashboard</h1><span>Academic Workspace</span></header>
+    <section class="page">
+      
+<div class="welcome">
+  <h2>Welcome, Student!</h2>
+  <p>A simple space to organise your coursework and keep track of academic goals.</p>
+</div>
+<div class="cards">
+  <article class="card"><h3>Assignments</h3><p class="number" id="assignmentCount">0</p><p>Total assignments</p><a href="assignments.html">Manage assignments</a></article>
+  <article class="card"><h3>Subjects</h3><p class="number">6</p><p>Current semester subjects</p><a href="subjects.html">View subjects</a></article>
+  <article class="card"><h3>Current CGPA</h3><p class="number">—</p><p>Overall academic performance</p></article>
+  <article class="card"><h3>Academic Goals</h3><p class="number" id="goalProgress">0%</p><p>Goals completed</p><a href="goals.html">Manage goals</a></article>
+</div>
+<div class="panel"><h2>Quick Links</h2><p>Use the navigation on the left to open each section.</p></div>
+
+    </section>
+    <footer>Student Academic Dashboard</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+* {box-sizing: border-box;}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #172b46;
+  background: #f4f5f8;
+}
+
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  position: fixed;
+  padding: 20px 16px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+}
+
+.avatar {
+  width: 82px;
+  height: 82px;
+  display: block;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.side-label {
+  color: #888;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+nav a,
+.logout {
+  display: block;
+  padding: 13px 14px;
+  margin: 5px 0;
+  color: #172b46;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+nav a:hover,
+nav a.active {
+  background: #fff0df;
+  color: #c96e00;
+}
+
+.logout {
+  margin-top: 30px;
+  border: 1px solid #ddd;
+  text-align: center;
+  color: #c43b2e;
+}
+
+.main {
+  margin-left: 220px;
+  min-height: 100vh;
+}
+
+.topbar {
+  min-height: 67px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar h1 {
+  font-size: 25px;
+}
+
+.topbar span,
+.muted {
+  color: #777;
+}
+
+.page {
+  padding: 28px 30px;
+}
+
+.welcome {
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: #fff0df;
+  border: 1px solid #f5d0a5;
+  border-radius: 15px;
+}
+
+.welcome h2 {
+  margin: 0 0 12px;
+  font-size: 30px;
+}
+
+.welcome p {
+  color: #59677a;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card,
+.panel {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #dce1e9;
+  border-radius: 14px;
+}
+
+.card h3 {
+  color: #c96e00;
+  margin-top: 0;
+}
+
+.number {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #c96e00;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.panel {
+  margin-top: 22px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  padding: 11px;
+  border: 1px solid #ccd3df;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+button {
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 7px;
+  background: #df7900;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #bd6500;
+}
+
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+li {
+  margin: 12px 0;
+}
+
+.delete {
+  margin-left: 10px;
+  padding: 3px 9px;
+  background: #fff;
+  border: 1px solid #e2a39b;
+  color: #bd382d;
+}
+
+.profile-large {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #888;
+}
+
+.login-body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #dce1e9;
+  border-radius: 15px;
+  box-shadow: 0 5px 22px #172b4612;
+}
+
+.login-box h1 {
+  margin-bottom: 5px;
+  color: #17365d;
+}
+
+.login-box h2 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.login-avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.login-box label {
+  display: block;
+  margin: 15px 0 6px;
+}
+
+.login-box input {
+  width: 100%;
+}
+
+.login-box button {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.login-box .muted {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.message {
+  color: #b33;
+}
+
+@media (max-width: 950px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);}
+}
+
+@media (max-width: 650px) {
+  .sidebar { width: 100%; min-height: auto; position: static; }
+  .avatar, .side-label, .logout { display: none; }
+  nav { display: flex; flex-wrap: wrap; }
+  nav a { padding: 9px; }
+  .main { margin-left: 0; }
+  .topbar { padding: 0 16px; }
+  .topbar h1 { font-size: 18px; }
+  .topbar span { display: none; }
+  .page { padding: 18px; }
+  .cards { grid-template-columns: 1fr; }
+}
+.settings-logout {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  color: #c43b2e;
+  text-decoration: none;
+}
+
+.settings-logout:hover {
+  background: #fff0df;
+}
+
+#profileForm input {
+  width: 230px;
+  max-width: 100%;
+}
+#profileForm label {
+  font-weight: bold;
+}
